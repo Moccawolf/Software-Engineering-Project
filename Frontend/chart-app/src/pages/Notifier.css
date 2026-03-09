@@ -1,0 +1,45 @@
+body{
+    background-color: lightgray;
+}
+.nContainer{
+    width: 60vw;
+    height: auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.notifier{
+    width: 60vw;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form{
+    text-align: center;
+    width: 40vw;
+    margin: auto;
+}
+.info{
+    background-color: green;
+    color:white;
+}
+.warning{
+    background-color:yellow;
+}
+.critical{
+    background-color:red;
+    color:white;
+}
+option {
+    background-color: black;
+}
+.openPreview{
+
+    margin-top:1rem;
+    margin-bottom: 1rem;
+}
